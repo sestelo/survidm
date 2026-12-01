@@ -4,7 +4,7 @@ markov.test <- function (formula, s, nm.method = "LM", data)
 
   if (missing(formula))
     stop("Argument 'formula' is missing with no default")
-  if (class(formula) !="formula") stop("The argument 'formula' must be of class 'formula'")
+  if (!inherits(formula, "formula")) stop("The argument 'formula' must be of class 'formula'")
   if (missing(data))
     stop("Argument 'data' is missing with no default")
   if (missing(s)) {
