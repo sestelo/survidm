@@ -39,6 +39,6 @@ Imports:
     ggplot2,
     gridExtra, 
     plotly
-RoxygenNote: 7.1.1
 LinkingTo: 
     Rcpp
+Config/roxygen2/version: 8.1.1
