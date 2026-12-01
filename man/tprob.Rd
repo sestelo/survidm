@@ -131,10 +131,10 @@ Possible options for argument window are \code{"gaussian"},
 \code{"triangular"}, \code{"quartic"} or \code{"cosine"}. The LIDA estimator
 was labelled according to the acronym of the Lifetime Data Analysis journal
 in which the estimator was described for the first time (Meira-Machado,
-U?a-?lvarez and Cadarso-Su?rez, 2006).
+de Una-Alvarez and Cadarso-Suarez, 2006).
 
 Possible methods are:
-\itemize{
+\describe{
 \item{\code{AJ} }{Aalen-Johansen estimator}
 \item{\code{PAJ} }{Presmoothed Aalen-Johansen estimator}
 \item{\code{LIDA} }{LIDA estimator}

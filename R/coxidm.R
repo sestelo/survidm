@@ -6,7 +6,7 @@ coxidm <- function (formula, data, semiMarkov = FALSE) {
     stop("Argument 'formula' is missing with no default")
   if (missing(data))
     stop("Argument 'data' is missing with no default")
-  if (class(formula) != "formula")
+  if (!inherits(formula, "formula"))
     stop("Argument 'formula' must be of class 'formula'")
   # if (all(class(colonIDM) != "survIDM"))
   #  stop("Argument 'object' must be of class 'survIDM'")

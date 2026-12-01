@@ -3,8 +3,16 @@ Type: Package
 Title: Inference and Prediction in an Illness-Death Model
 Version: 1.3.3
 Date: 2026-12-01
-Author: Luis Meira-Machado, Marta Sestelo and Gustavo Soutinho
-Maintainer: Marta Sestelo <sestelo@uvigo.es>
+Authors@R: c(person(given = "Luis",
+                    family = "Meira-Machado",
+                    role = "aut"),
+             person(given = "Marta",
+                    family = "Sestelo",
+                    role = c("aut", "cre"),
+                    email = "sestelo@uvigo.es"),
+             person(given = "Gustavo",
+                    family = "Soutinho",
+                    role = "aut"))
 Description: Newly developed methods for the estimation of several probabilities
       in an illness-death model. The package can be used to obtain nonparametric and 
       semiparametric estimates for: transition probabilities, occupation probabilities, 
@@ -31,6 +39,6 @@ Imports:
     ggplot2,
     gridExtra, 
     plotly
-RoxygenNote: 7.1.1
 LinkingTo: 
     Rcpp
+Config/roxygen2/version: 8.1.1
